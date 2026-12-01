@@ -1,0 +1,35 @@
+# Baseline autoencoder, M=16, R=1/4, BPSK equivalent
+# Paper: Fig. 4
+name: ae_m16_r14_bpsk
+description: >-
+  Baseline one-hot autoencoder (Section II-A) for M=16, R=1/4, equivalent to rate-1/4 convolutionally coded BPSK.
+
+system:
+  model_type: baseline
+  k: 4                  # M = 16 messages, one-hot input
+  code_rate: "1/4"
+  modulation_order: 2     # BPSK equivalent: n = k / R = 16 complex channel uses
+  normalization: energy
+
+training:                 # Section III-A
+  ebn0_db: 5.0
+  num_messages: 1000000
+  epochs: 50
+  batch_size: 2000
+  learning_rate: 0.001
+  seed: 0
+
+evaluation:               # paper: 1e6 messages per point; continued here until 100 bit errors
+  ebn0_db: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  num_messages: 1000000
+  target_bit_errors: 100
+  max_messages: 20000000
+  block_length_bits: 800
+
+conventional:             # Fig. 1: K = 800, constraint length 7, Viterbi hard and soft decisions
+  info_block_length: 800
+  constraint_length: 7
+  decisions: [hard, soft]
+  num_bits: 8000000
+  target_bit_errors: 100
+  max_bits: 40000000
