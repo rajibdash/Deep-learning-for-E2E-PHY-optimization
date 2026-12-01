@@ -1,4 +1,4 @@
-# Small campaign that exercises every agent in a few seconds (continuous integration).
+# Small campaign that exercises every agent in a few seconds (smoke test).
 #
 # It uses the QPSK-equivalent layout, which has spare width (2n = 2k) and becomes
 # decodable within a few hundred gradient steps, so the default health gate passes.
