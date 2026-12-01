@@ -1,0 +1,53 @@
+name: lcae_k8_r12_qam16
+description: Low-complexity autoencoder (Table I) for M=256, R=1/2, equivalent to
+  half-rate convolutionally coded 16-QAM.
+system:
+  model_type: low_complexity
+  k: 8
+  code_rate: 1/2
+  modulation_order: 16
+  normalization: energy
+training:
+  ebn0_db: 5.0
+  num_messages: 1000000
+  epochs: 100
+  batch_size: 1000
+  learning_rate: 0.001
+  initialization: auto
+  seed: 0
+  max_restarts: 3
+  diagnostics_messages: 100000
+evaluation:
+  ebn0_db:
+  - 0.0
+  - 1.0
+  - 2.0
+  - 3.0
+  - 4.0
+  - 5.0
+  - 6.0
+  - 7.0
+  - 8.0
+  - 9.0
+  - 10.0
+  num_messages: 1000000
+  max_messages: 20000000
+  target_bit_errors: 100
+  batch_size: 100000
+  block_length_bits: 800
+  seed: 20200120
+conventional:
+  enabled: true
+  info_block_length: 800
+  constraint_length: 7
+  generators: null
+  decisions:
+  - hard
+  - soft
+  terminate: true
+  llr: exact
+  num_bits: 8000000
+  max_bits: 40000000
+  target_bit_errors: 100
+  batch_blocks: 500
+  seed: 20191119

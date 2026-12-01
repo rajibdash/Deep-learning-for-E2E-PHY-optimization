@@ -1,0 +1,34 @@
+# Agent campaign for the paper's main configuration.
+#
+# Searches the training Eb/N0 and the learning rate with two seeds per point, prunes
+# by successive halving, validates the winner against the quality gates and releases
+# it to the "staging" stage of the model registry.
+name: lcae_k8_campaign
+experiment: ../experiments/lcae_k8_r12_qam16.yaml
+preset: fast                     # 30 epochs of 1000 steps per full-length trial
+
+search_space:
+  ebn0_db: [3.0, 5.0, 7.0]       # the paper trains at 5 dB
+  learning_rate: [0.001, 0.003]  # the paper uses 0.001
+seeds_per_point: 2
+max_points: 8
+
+objective:                       # all trials are compared at these operating points
+  ebn0_db: [4.0, 8.0]
+  messages: 100000
+
+budget:
+  training_steps: 150000         # 5 full-length trials; an exhaustive run would need 12
+
+halving:
+  first_rung_epochs: 3
+  reduction: 3
+
+max_rounds: 2                    # a failed round is followed by fresh seeds for the best points
+refine_points: 2
+
+gates: ../gates/lcae_k8_r12_qam16.yaml
+
+release:
+  model_name: lcae_k8_r12_qam16
+  stage: staging

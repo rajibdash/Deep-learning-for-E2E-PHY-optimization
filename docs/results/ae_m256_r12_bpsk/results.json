@@ -1,0 +1,1717 @@
+{
+  "autoencoder": {
+    "kind": "simulation",
+    "label": "Autoencoder: M=256, R=1/2, Mmod=2",
+    "meta": {
+      "block_length_bits": 800,
+      "messages_per_block": 100,
+      "seed": 20200120,
+      "system": "ae_k8_r1-2_m2"
+    },
+    "name": "autoencoder",
+    "points": [
+      {
+        "ber": 0.120378375,
+        "ber_ci": [
+          0.11992560400321076,
+          0.12083114599678924
+        ],
+        "bit_errors": 963027,
+        "bits": 8000000,
+        "bler": 1.0,
+        "bler_ci": [
+          0.9996160016293234,
+          1.0
+        ],
+        "block_errors": 10000,
+        "blocks": 10000,
+        "ebn0_db": 0.0,
+        "mer": 0.239261,
+        "mer_ci": [
+          0.23842581855270187,
+          0.24009818467586577
+        ],
+        "message_errors": 239261,
+        "messages": 1000000
+      },
+      {
+        "ber": 0.069049125,
+        "ber_ci": [
+          0.06868663719490845,
+          0.06941161280509156
+        ],
+        "bit_errors": 552393,
+        "bits": 8000000,
+        "bler": 1.0,
+        "bler_ci": [
+          0.9996160016293234,
+          1.0
+        ],
+        "block_errors": 10000,
+        "blocks": 10000,
+        "ebn0_db": 1.0,
+        "mer": 0.137114,
+        "mer_ci": [
+          0.1364412296348219,
+          0.13778955837771936
+        ],
+        "message_errors": 137114,
+        "messages": 1000000
+      },
+      {
+        "ber": 0.032430125,
+        "ber_ci": [
+          0.03217274157835634,
+          0.032687508421643655
+        ],
+        "bit_errors": 259441,
+        "bits": 8000000,
+        "bler": 0.9989,
+        "bler_ci": [
+          0.9980311970799692,
+          0.9993856493457697
+        ],
+        "block_errors": 9989,
+        "blocks": 10000,
+        "ebn0_db": 2.0,
+        "mer": 0.06439,
+        "mer_ci": [
+          0.06391060531036775,
+          0.06487274143252965
+        ],
+        "message_errors": 64390,
+        "messages": 1000000
+      },
+      {
+        "ber": 0.01192975,
+        "ber_ci": [
+          0.011770654894119301,
+          0.012088845105880697
+        ],
+        "bit_errors": 95438,
+        "bits": 8000000,
+        "bler": 0.9067,
+        "bler_ci": [
+          0.9008421812457733,
+          0.9122454744795182
+        ],
+        "block_errors": 9067,
+        "blocks": 10000,
+        "ebn0_db": 3.0,
+        "mer": 0.023647,
+        "mer_ci": [
+          0.023351014646684744,
+          0.02394664512012365
+        ],
+        "message_errors": 23647,
+        "messages": 1000000
+      },
+      {
+        "ber": 0.00325275,
+        "ber_ci": [
+          0.0031689368386761453,
+          0.0033365631613238547
+        ],
+        "bit_errors": 26022,
+        "bits": 8000000,
+        "bler": 0.4741,
+        "bler_ci": [
+          0.46432515625826853,
+          0.4838947348573325
+        ],
+        "block_errors": 4741,
+        "blocks": 10000,
+        "ebn0_db": 4.0,
+        "mer": 0.006423,
+        "mer_ci": [
+          0.006268311529022227,
+          0.0065814805678512745
+        ],
+        "message_errors": 6423,
+        "messages": 1000000
+      },
+      {
+        "ber": 0.000628625,
+        "ber_ci": [
+          0.0005916625494882875,
+          0.0006655874505117124
+        ],
+        "bit_errors": 5029,
+        "bits": 8000000,
+        "bler": 0.1161,
+        "bler_ci": [
+          0.10996824920146811,
+          0.12252658474753736
+        ],
+        "block_errors": 1161,
+        "blocks": 10000,
+        "ebn0_db": 5.0,
+        "mer": 0.00124,
+        "mer_ci": [
+          0.0011729148359518125,
+          0.0013109170813308541
+        ],
+        "message_errors": 1240,
+        "messages": 1000000
+      },
+      {
+        "ber": 7.3875e-05,
+        "ber_ci": [
+          6.141955488566648e-05,
+          8.633044511433353e-05
+        ],
+        "bit_errors": 591,
+        "bits": 8000000,
+        "bler": 0.0147,
+        "bler_ci": [
+          0.012520656667208162,
+          0.017252052151370538
+        ],
+        "block_errors": 147,
+        "blocks": 10000,
+        "ebn0_db": 6.0,
+        "mer": 0.000149,
+        "mer_ci": [
+          0.00012692063182138643,
+          0.0001749196674922275
+        ],
+        "message_errors": 149,
+        "messages": 1000000
+      },
+      {
+        "ber": 1.0833333333333334e-05,
+        "ber_ci": [
+          6.26815101371976e-06,
+          1.5398515652946907e-05
+        ],
+        "bit_errors": 104,
+        "bits": 9600000,
+        "bler": 0.002,
+        "bler_ci": [
+          0.0013444113556504364,
+          0.0029743276912235833
+        ],
+        "block_errors": 24,
+        "blocks": 12000,
+        "ebn0_db": 7.0,
+        "mer": 2e-05,
+        "mer_ci": [
+          1.3440602888343796e-05,
+          2.9760474499601482e-05
+        ],
+        "message_errors": 24,
+        "messages": 1200000
+      },
+      {
+        "ber": 4e-07,
+        "ber_ci": [
+          0.0,
+          8.215060889997885e-07
+        ],
+        "bit_errors": 16,
+        "bits": 40000000,
+        "bler": 8e-05,
+        "bler_ci": [
+          3.111086355358979e-05,
+          0.00020570011886754752
+        ],
+        "block_errors": 4,
+        "blocks": 50000,
+        "ebn0_db": 8.0,
+        "mer": 8e-07,
+        "mer_ci": [
+          3.111044193300467e-07,
+          2.0571855252711186e-06
+        ],
+        "message_errors": 4,
+        "messages": 5000000
+      },
+      {
+        "ber": 0.0,
+        "ber_ci": [
+          0.0,
+          7.682911738670438e-07
+        ],
+        "bit_errors": 0,
+        "bits": 40000000,
+        "bler": 0.0,
+        "bler_ci": [
+          0.0,
+          7.682327414500052e-05
+        ],
+        "block_errors": 0,
+        "blocks": 50000,
+        "ebn0_db": 9.0,
+        "mer": 0.0,
+        "mer_ci": [
+          0.0,
+          7.682911738670438e-07
+        ],
+        "message_errors": 0,
+        "messages": 5000000
+      },
+      {
+        "ber": 0.0,
+        "ber_ci": [
+          0.0,
+          7.682911738670438e-07
+        ],
+        "bit_errors": 0,
+        "bits": 40000000,
+        "bler": 0.0,
+        "bler_ci": [
+          0.0,
+          7.682327414500052e-05
+        ],
+        "block_errors": 0,
+        "blocks": 50000,
+        "ebn0_db": 10.0,
+        "mer": 0.0,
+        "mer_ci": [
+          0.0,
+          7.682911738670438e-07
+        ],
+        "message_errors": 0,
+        "messages": 5000000
+      }
+    ]
+  },
+  "complexity": {
+    "layers": [
+      {
+        "layer": "Input",
+        "output_dim": 256,
+        "parameters": 0
+      },
+      {
+        "layer": "Dense-ReLU",
+        "output_dim": 256,
+        "parameters": 65792
+      },
+      {
+        "layer": "Dense-ReLU",
+        "output_dim": 256,
+        "parameters": 65792
+      },
+      {
+        "layer": "Dense-Linear",
+        "output_dim": 32,
+        "parameters": 8224
+      },
+      {
+        "layer": "Normalization",
+        "output_dim": 32,
+        "parameters": 0
+      },
+      {
+        "layer": "Noise",
+        "output_dim": 32,
+        "parameters": 0
+      },
+      {
+        "layer": "Dense-ReLU",
+        "output_dim": 256,
+        "parameters": 8448
+      },
+      {
+        "layer": "Dense-ReLU",
+        "output_dim": 256,
+        "parameters": 65792
+      },
+      {
+        "layer": "Dense-Softmax",
+        "output_dim": 256,
+        "parameters": 65792
+      }
+    ],
+    "model_type": "baseline",
+    "operations": {
+      "autoencoder_per_block": 55968000,
+      "autoencoder_to_viterbi_ratio": 271.2468982630273,
+      "messages_per_block": 100,
+      "per_information_bit": 69960.0,
+      "per_layer": [
+        {
+          "additions": 65792,
+          "layer": "Dense-ReLU",
+          "multiplications": 65536,
+          "output_dim": 256,
+          "total": 131584,
+          "transfer_functions": 256
+        },
+        {
+          "additions": 65792,
+          "layer": "Dense-ReLU",
+          "multiplications": 65536,
+          "output_dim": 256,
+          "total": 131584,
+          "transfer_functions": 256
+        },
+        {
+          "additions": 8224,
+          "layer": "Dense-Linear",
+          "multiplications": 8192,
+          "output_dim": 32,
+          "total": 16448,
+          "transfer_functions": 32
+        },
+        {
+          "additions": 8448,
+          "layer": "Dense-ReLU",
+          "multiplications": 8192,
+          "output_dim": 256,
+          "total": 16896,
+          "transfer_functions": 256
+        },
+        {
+          "additions": 65792,
+          "layer": "Dense-ReLU",
+          "multiplications": 65536,
+          "output_dim": 256,
+          "total": 131584,
+          "transfer_functions": 256
+        },
+        {
+          "additions": 65792,
+          "layer": "Dense-Softmax",
+          "multiplications": 65536,
+          "output_dim": 256,
+          "total": 131584,
+          "transfer_functions": 256
+        }
+      ],
+      "per_message": {
+        "additions": 279840,
+        "multiplications": 278528,
+        "total": 559680,
+        "transfer_functions": 1312
+      },
+      "viterbi_coded_block_length": 1612,
+      "viterbi_memory": 6,
+      "viterbi_per_block": 206336
+    },
+    "parameter_comparison": {
+      "baseline": {
+        "input_dim": 256,
+        "parameters": 279840
+      },
+      "low_complexity": {
+        "input_dim": 8,
+        "parameters": 4520
+      },
+      "reduction_factor": 61.91150442477876
+    },
+    "parameters": {
+      "input_dim": 256,
+      "receiver": 140032,
+      "total": 279840,
+      "transmitter": 139808
+    }
+  },
+  "config": {
+    "conventional": {
+      "batch_blocks": 500,
+      "constraint_length": 7,
+      "decisions": [
+        "hard",
+        "soft"
+      ],
+      "enabled": true,
+      "generators": null,
+      "info_block_length": 800,
+      "llr": "exact",
+      "max_bits": 40000000,
+      "num_bits": 8000000,
+      "seed": 20191119,
+      "target_bit_errors": 100,
+      "terminate": true
+    },
+    "description": "Baseline one-hot autoencoder (Section II-A) for M=256, R=1/2, equivalent to rate-1/2 convolutionally coded BPSK.",
+    "evaluation": {
+      "batch_size": 100000,
+      "block_length_bits": 800,
+      "ebn0_db": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0
+      ],
+      "max_messages": 5000000,
+      "num_messages": 1000000,
+      "seed": 20200120,
+      "target_bit_errors": 100
+    },
+    "name": "ae_m256_r12_bpsk",
+    "system": {
+      "code_rate": "1/2",
+      "k": 8,
+      "model_type": "baseline",
+      "modulation_order": 2,
+      "normalization": "energy"
+    },
+    "training": {
+      "batch_size": 2000,
+      "diagnostics_messages": 100000,
+      "ebn0_db": 5.0,
+      "epochs": 50,
+      "initialization": "auto",
+      "learning_rate": 0.001,
+      "max_restarts": 3,
+      "num_messages": 1000000,
+      "seed": 0
+    }
+  },
+  "conventional": {
+    "cc_hard": {
+      "kind": "simulation",
+      "label": "R=1/2 hard decoding CC, BPSK",
+      "meta": {
+        "coded": true,
+        "constraint_length": 7,
+        "decision": "hard",
+        "generators_octal": [
+          "0o133",
+          "0o171"
+        ],
+        "info_block_length": 800,
+        "llr": "exact",
+        "modulation": "BPSK",
+        "seed": 20191119,
+        "terminated": true
+      },
+      "name": "cc_hard",
+      "points": [
+        {
+          "ber": 0.369415125,
+          "ber_ci": [
+            0.36836962076158336,
+            0.37046062923841666
+          ],
+          "bit_errors": 2955321,
+          "bits": 8000000,
+          "bler": 1.0,
+          "bler_ci": [
+            0.9996160016293234,
+            1.0
+          ],
+          "block_errors": 10000,
+          "blocks": 10000,
+          "ebn0_db": 0.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.2510855,
+          "ber_ci": [
+            0.249905536454675,
+            0.25226546354532503
+          ],
+          "bit_errors": 2008684,
+          "bits": 8000000,
+          "bler": 1.0,
+          "bler_ci": [
+            0.9996160016293234,
+            1.0
+          ],
+          "block_errors": 10000,
+          "blocks": 10000,
+          "ebn0_db": 1.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.116077875,
+          "ber_ci": [
+            0.11512715952101442,
+            0.11702859047898558
+          ],
+          "bit_errors": 928623,
+          "bits": 8000000,
+          "bler": 0.9997,
+          "bler_ci": [
+            0.9991182642277636,
+            0.9998979678005822
+          ],
+          "block_errors": 9997,
+          "blocks": 10000,
+          "ebn0_db": 2.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0319985,
+          "ber_ci": [
+            0.03152215273739328,
+            0.032474847262606715
+          ],
+          "bit_errors": 255988,
+          "bits": 8000000,
+          "bler": 0.9368,
+          "bler_ci": [
+            0.9318612058051992,
+            0.9414033332181777
+          ],
+          "block_errors": 9368,
+          "blocks": 10000,
+          "ebn0_db": 3.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.005413,
+          "ber_ci": [
+            0.005245678118555696,
+            0.005580321881444305
+          ],
+          "bit_errors": 43304,
+          "bits": 8000000,
+          "bler": 0.4727,
+          "bler_ci": [
+            0.46292715486602526,
+            0.48249381144501363
+          ],
+          "block_errors": 4727,
+          "blocks": 10000,
+          "ebn0_db": 4.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.000572125,
+          "ber_ci": [
+            0.0005280262547210824,
+            0.0006162237452789177
+          ],
+          "bit_errors": 4577,
+          "bits": 8000000,
+          "bler": 0.0879,
+          "bler_ci": [
+            0.0825074287038378,
+            0.09360906275327387
+          ],
+          "block_errors": 879,
+          "blocks": 10000,
+          "ebn0_db": 5.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 4.2625e-05,
+          "ber_ci": [
+            3.200914503723583e-05,
+            5.324085496276417e-05
+          ],
+          "bit_errors": 341,
+          "bits": 8000000,
+          "bler": 0.0078,
+          "bler_ci": [
+            0.006254775829182484,
+            0.009723232166911556
+          ],
+          "block_errors": 78,
+          "blocks": 10000,
+          "ebn0_db": 6.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 7.25e-07,
+          "ber_ci": [
+            2.229438348351263e-07,
+            1.2270561651648739e-06
+          ],
+          "bit_errors": 29,
+          "bits": 40000000,
+          "bler": 0.0002,
+          "bler_ci": [
+            0.00010864321606212209,
+            0.00036814932877322047
+          ],
+          "block_errors": 10,
+          "blocks": 50000,
+          "ebn0_db": 7.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 1.5e-07,
+          "ber_ci": [
+            0.0,
+            3.578834947447424e-07
+          ],
+          "bit_errors": 6,
+          "bits": 40000000,
+          "bler": 4e-05,
+          "bler_ci": [
+            1.0969511301390302e-05,
+            0.0001458476169816786
+          ],
+          "block_errors": 2,
+          "blocks": 50000,
+          "ebn0_db": 8.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 9.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 10.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        }
+      ]
+    },
+    "cc_soft": {
+      "kind": "simulation",
+      "label": "R=1/2 soft decoding CC, BPSK",
+      "meta": {
+        "coded": true,
+        "constraint_length": 7,
+        "decision": "soft",
+        "generators_octal": [
+          "0o133",
+          "0o171"
+        ],
+        "info_block_length": 800,
+        "llr": "exact",
+        "modulation": "BPSK",
+        "seed": 20191119,
+        "terminated": true
+      },
+      "name": "cc_soft",
+      "points": [
+        {
+          "ber": 0.154106875,
+          "ber_ci": [
+            0.15300860919200096,
+            0.15520514080799905
+          ],
+          "bit_errors": 1232855,
+          "bits": 8000000,
+          "bler": 1.0,
+          "bler_ci": [
+            0.9996160016293234,
+            1.0
+          ],
+          "block_errors": 10000,
+          "blocks": 10000,
+          "ebn0_db": 0.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.040456125,
+          "ber_ci": [
+            0.03988067625029065,
+            0.04103157374970935
+          ],
+          "bit_errors": 323649,
+          "bits": 8000000,
+          "bler": 0.9479,
+          "bler_ci": [
+            0.9433698460907218,
+            0.952086168168826
+          ],
+          "block_errors": 9479,
+          "blocks": 10000,
+          "ebn0_db": 1.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.005261375,
+          "ber_ci": [
+            0.0050810396812964,
+            0.005441710318703601
+          ],
+          "bit_errors": 42091,
+          "bits": 8000000,
+          "bler": 0.4178,
+          "bler_ci": [
+            0.4081668880834637,
+            0.42749624124867547
+          ],
+          "block_errors": 4178,
+          "blocks": 10000,
+          "ebn0_db": 2.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.00037075,
+          "ber_ci": [
+            0.0003343762215732971,
+            0.0004071237784267029
+          ],
+          "bit_errors": 2966,
+          "bits": 8000000,
+          "bler": 0.0554,
+          "bler_ci": [
+            0.051084735868163686,
+            0.06005671548304192
+          ],
+          "block_errors": 554,
+          "blocks": 10000,
+          "ebn0_db": 3.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 1.275e-05,
+          "ber_ci": [
+            6.723807421497972e-06,
+            1.877619257850203e-05
+          ],
+          "bit_errors": 102,
+          "bits": 8000000,
+          "bler": 0.0023,
+          "bler_ci": [
+            0.001533154495882851,
+            0.0034490774822886323
+          ],
+          "block_errors": 23,
+          "blocks": 10000,
+          "ebn0_db": 4.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 3e-07,
+          "ber_ci": [
+            0.0,
+            6.600623744170152e-07
+          ],
+          "bit_errors": 12,
+          "bits": 40000000,
+          "bler": 6e-05,
+          "bler_ci": [
+            2.0405619612978105e-05,
+            0.00017640843573912503
+          ],
+          "block_errors": 3,
+          "blocks": 50000,
+          "ebn0_db": 5.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 1e-07,
+          "ber_ci": [
+            0.0,
+            2.959963984540054e-07
+          ],
+          "bit_errors": 4,
+          "bits": 40000000,
+          "bler": 2e-05,
+          "bler_ci": [
+            3.530499822832098e-06,
+            0.00011328970139120264
+          ],
+          "block_errors": 1,
+          "blocks": 50000,
+          "ebn0_db": 6.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 7.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 8.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 9.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0,
+          "ber_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "bit_errors": 0,
+          "bits": 40000000,
+          "bler": 0.0,
+          "bler_ci": [
+            0.0,
+            7.682327414500052e-05
+          ],
+          "block_errors": 0,
+          "blocks": 50000,
+          "ebn0_db": 10.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        }
+      ]
+    },
+    "uncoded": {
+      "kind": "theory",
+      "label": "BPSK uncoded",
+      "meta": {},
+      "name": "uncoded",
+      "points": [
+        {
+          "ber": 0.07864960352514261,
+          "ber_ci": [
+            0.07864960352514261,
+            0.07864960352514261
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 0.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.056281951976541504,
+          "ber_ci": [
+            0.056281951976541504,
+            0.056281951976541504
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 1.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.037506128358925986,
+          "ber_ci": [
+            0.037506128358925986,
+            0.037506128358925986
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 2.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.022878407561085373,
+          "ber_ci": [
+            0.022878407561085373,
+            0.022878407561085373
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 3.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.012500818040737556,
+          "ber_ci": [
+            0.012500818040737556,
+            0.012500818040737556
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 4.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.00595386714777867,
+          "ber_ci": [
+            0.00595386714777867,
+            0.00595386714777867
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 5.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0023882907809328205,
+          "ber_ci": [
+            0.0023882907809328205,
+            0.0023882907809328205
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 6.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.0007726748153784524,
+          "ber_ci": [
+            0.0007726748153784524,
+            0.0007726748153784524
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 7.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 0.00019090777407601827,
+          "ber_ci": [
+            0.00019090777407601827,
+            0.00019090777407601827
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 8.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 3.3627228419607334e-05,
+          "ber_ci": [
+            3.3627228419607334e-05,
+            3.3627228419607334e-05
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 9.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        },
+        {
+          "ber": 3.872108215515017e-06,
+          "ber_ci": [
+            3.872108215515017e-06,
+            3.872108215515017e-06
+          ],
+          "bit_errors": 0,
+          "bits": 0,
+          "bler": null,
+          "bler_ci": null,
+          "block_errors": 0,
+          "blocks": 0,
+          "ebn0_db": 10.0,
+          "mer": null,
+          "mer_ci": null,
+          "message_errors": 0,
+          "messages": 0
+        }
+      ]
+    }
+  },
+  "diagnostics": {
+    "healthy": true,
+    "max_energy": 16.00000063056226,
+    "mean_energy": 15.999999996323037,
+    "min_distance": 4.155913198544639,
+    "min_distance_exact": true,
+    "noise_free_bit_errors": 0,
+    "noise_free_message_errors": 0,
+    "reference_distance": 2.8284271247461903
+  },
+  "training": {
+    "attempts": [
+      {
+        "attempt": 0,
+        "ber": 0.00066875,
+        "duration_s": 924.166,
+        "epochs": 50,
+        "healthy": true,
+        "initialization": "keras_default",
+        "loss": 0.003671180922538042,
+        "mer": 0.00125,
+        "min_distance": 4.155913198544639,
+        "noise_free_message_errors": 0,
+        "seed": 0,
+        "steps": 25000
+      }
+    ],
+    "duration_s": 924.166,
+    "healthy": true,
+    "history": [
+      {
+        "ber": 0.0012775,
+        "elapsed_s": 21.35,
+        "epoch": 1,
+        "healthy": true,
+        "loss": 0.33865025639533997,
+        "mer": 0.00259,
+        "min_distance": 3.834523079196898,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00129,
+        "elapsed_s": 33.637,
+        "epoch": 2,
+        "healthy": true,
+        "loss": 0.010704830288887024,
+        "mer": 0.00255,
+        "min_distance": 3.903993082341554,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00109,
+        "elapsed_s": 45.482,
+        "epoch": 3,
+        "healthy": true,
+        "loss": 0.008670573122799397,
+        "mer": 0.00211,
+        "min_distance": 3.9503651217533577,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.001295,
+        "elapsed_s": 65.997,
+        "epoch": 4,
+        "healthy": true,
+        "loss": 0.007839049212634563,
+        "mer": 0.00259,
+        "min_distance": 3.8663662793216402,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00128625,
+        "elapsed_s": 86.518,
+        "epoch": 5,
+        "healthy": true,
+        "loss": 0.007456182036548853,
+        "mer": 0.0026,
+        "min_distance": 4.027969260780741,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00119125,
+        "elapsed_s": 107.034,
+        "epoch": 6,
+        "healthy": true,
+        "loss": 0.006919276900589466,
+        "mer": 0.00238,
+        "min_distance": 4.024475264198398,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0013025,
+        "elapsed_s": 127.55,
+        "epoch": 7,
+        "healthy": true,
+        "loss": 0.006330067291855812,
+        "mer": 0.00271,
+        "min_distance": 3.953800310962552,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0010025,
+        "elapsed_s": 148.077,
+        "epoch": 8,
+        "healthy": true,
+        "loss": 0.006497188936918974,
+        "mer": 0.00204,
+        "min_distance": 3.99658051640946,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00098375,
+        "elapsed_s": 168.594,
+        "epoch": 9,
+        "healthy": true,
+        "loss": 0.006116459611803293,
+        "mer": 0.00196,
+        "min_distance": 3.9787807043105805,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00119125,
+        "elapsed_s": 189.116,
+        "epoch": 10,
+        "healthy": true,
+        "loss": 0.005887841805815697,
+        "mer": 0.00233,
+        "min_distance": 4.000939414045149,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00083,
+        "elapsed_s": 201.037,
+        "epoch": 11,
+        "healthy": true,
+        "loss": 0.005844675470143557,
+        "mer": 0.00169,
+        "min_distance": 4.129358971337259,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0010975,
+        "elapsed_s": 221.553,
+        "epoch": 12,
+        "healthy": true,
+        "loss": 0.005488287191838026,
+        "mer": 0.00219,
+        "min_distance": 4.092869741723681,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00087125,
+        "elapsed_s": 242.068,
+        "epoch": 13,
+        "healthy": true,
+        "loss": 0.005918143782764673,
+        "mer": 0.00177,
+        "min_distance": 4.101487756680467,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00097,
+        "elapsed_s": 262.582,
+        "epoch": 14,
+        "healthy": true,
+        "loss": 0.005568086169660091,
+        "mer": 0.00186,
+        "min_distance": 4.144428410672519,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00089125,
+        "elapsed_s": 283.101,
+        "epoch": 15,
+        "healthy": true,
+        "loss": 0.00545290345326066,
+        "mer": 0.00174,
+        "min_distance": 4.169721162100308,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00083,
+        "elapsed_s": 303.619,
+        "epoch": 16,
+        "healthy": true,
+        "loss": 0.005305824801325798,
+        "mer": 0.00169,
+        "min_distance": 4.180740101342228,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.000905,
+        "elapsed_s": 315.55,
+        "epoch": 17,
+        "healthy": true,
+        "loss": 0.004895719233900309,
+        "mer": 0.00175,
+        "min_distance": 4.088173100982064,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0008625,
+        "elapsed_s": 336.068,
+        "epoch": 18,
+        "healthy": true,
+        "loss": 0.00551240611821413,
+        "mer": 0.00178,
+        "min_distance": 4.146255415616669,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00079,
+        "elapsed_s": 356.626,
+        "epoch": 19,
+        "healthy": true,
+        "loss": 0.005135332699865103,
+        "mer": 0.00156,
+        "min_distance": 4.220395325031017,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00084125,
+        "elapsed_s": 377.157,
+        "epoch": 20,
+        "healthy": true,
+        "loss": 0.0050345249474048615,
+        "mer": 0.00164,
+        "min_distance": 4.081464501957232,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00082375,
+        "elapsed_s": 394.95,
+        "epoch": 21,
+        "healthy": true,
+        "loss": 0.004820485133677721,
+        "mer": 0.00169,
+        "min_distance": 4.19600631667858,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00088875,
+        "elapsed_s": 412.999,
+        "epoch": 22,
+        "healthy": true,
+        "loss": 0.005163485184311867,
+        "mer": 0.00172,
+        "min_distance": 4.121120128213241,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0007525,
+        "elapsed_s": 430.95,
+        "epoch": 23,
+        "healthy": true,
+        "loss": 0.004511414561420679,
+        "mer": 0.00153,
+        "min_distance": 4.24323016095736,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0007525,
+        "elapsed_s": 448.926,
+        "epoch": 24,
+        "healthy": true,
+        "loss": 0.004817413631826639,
+        "mer": 0.0015,
+        "min_distance": 4.229525325985866,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.000795,
+        "elapsed_s": 466.82,
+        "epoch": 25,
+        "healthy": true,
+        "loss": 0.004647813271731138,
+        "mer": 0.00159,
+        "min_distance": 4.156802819021688,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00071375,
+        "elapsed_s": 481.092,
+        "epoch": 26,
+        "healthy": true,
+        "loss": 0.004593005869537592,
+        "mer": 0.00144,
+        "min_distance": 4.242209199668832,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00077125,
+        "elapsed_s": 501.609,
+        "epoch": 27,
+        "healthy": true,
+        "loss": 0.0045808530412614346,
+        "mer": 0.00161,
+        "min_distance": 4.233828704119298,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00072375,
+        "elapsed_s": 522.126,
+        "epoch": 28,
+        "healthy": true,
+        "loss": 0.004658117890357971,
+        "mer": 0.00148,
+        "min_distance": 4.248214088405006,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0006625,
+        "elapsed_s": 542.643,
+        "epoch": 29,
+        "healthy": true,
+        "loss": 0.004462416283786297,
+        "mer": 0.00128,
+        "min_distance": 4.178050517422521,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0009375,
+        "elapsed_s": 554.686,
+        "epoch": 30,
+        "healthy": true,
+        "loss": 0.004791243001818657,
+        "mer": 0.00182,
+        "min_distance": 4.21629123648174,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00081375,
+        "elapsed_s": 575.204,
+        "epoch": 31,
+        "healthy": true,
+        "loss": 0.004278932232409716,
+        "mer": 0.00158,
+        "min_distance": 3.975260872770536,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00075625,
+        "elapsed_s": 595.72,
+        "epoch": 32,
+        "healthy": true,
+        "loss": 0.004601706750690937,
+        "mer": 0.00152,
+        "min_distance": 4.212758792040266,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00081875,
+        "elapsed_s": 616.255,
+        "epoch": 33,
+        "healthy": true,
+        "loss": 0.004406508523970842,
+        "mer": 0.0016,
+        "min_distance": 4.28358933823721,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.000665,
+        "elapsed_s": 634.355,
+        "epoch": 34,
+        "healthy": true,
+        "loss": 0.004482264164835215,
+        "mer": 0.00142,
+        "min_distance": 4.179419517441057,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00065875,
+        "elapsed_s": 654.873,
+        "epoch": 35,
+        "healthy": true,
+        "loss": 0.004258493427187204,
+        "mer": 0.00137,
+        "min_distance": 4.297348194364112,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00074625,
+        "elapsed_s": 675.391,
+        "epoch": 36,
+        "healthy": true,
+        "loss": 0.004210168030112982,
+        "mer": 0.00155,
+        "min_distance": 4.219091836324813,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00061625,
+        "elapsed_s": 687.495,
+        "epoch": 37,
+        "healthy": true,
+        "loss": 0.0042939018458127975,
+        "mer": 0.00123,
+        "min_distance": 4.294192653083318,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00065375,
+        "elapsed_s": 708.011,
+        "epoch": 38,
+        "healthy": true,
+        "loss": 0.003948615398257971,
+        "mer": 0.0013,
+        "min_distance": 4.2445817240194925,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00069625,
+        "elapsed_s": 728.527,
+        "epoch": 39,
+        "healthy": true,
+        "loss": 0.004276521969586611,
+        "mer": 0.00146,
+        "min_distance": 4.273359077416348,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00064625,
+        "elapsed_s": 749.049,
+        "epoch": 40,
+        "healthy": true,
+        "loss": 0.004206556361168623,
+        "mer": 0.00133,
+        "min_distance": 4.257417042545195,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.000585,
+        "elapsed_s": 765.527,
+        "epoch": 41,
+        "healthy": true,
+        "loss": 0.004053685814142227,
+        "mer": 0.00124,
+        "min_distance": 4.242733194693764,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00062,
+        "elapsed_s": 777.543,
+        "epoch": 42,
+        "healthy": true,
+        "loss": 0.004120486322790384,
+        "mer": 0.00129,
+        "min_distance": 4.290323762419987,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00069625,
+        "elapsed_s": 798.058,
+        "epoch": 43,
+        "healthy": true,
+        "loss": 0.004156453534960747,
+        "mer": 0.00144,
+        "min_distance": 4.353025937916087,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.0006675,
+        "elapsed_s": 818.574,
+        "epoch": 44,
+        "healthy": true,
+        "loss": 0.004032727796584368,
+        "mer": 0.00138,
+        "min_distance": 4.209235251627562,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00058125,
+        "elapsed_s": 839.091,
+        "epoch": 45,
+        "healthy": true,
+        "loss": 0.004184679593890905,
+        "mer": 0.00119,
+        "min_distance": 4.287384604146064,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00058,
+        "elapsed_s": 850.808,
+        "epoch": 46,
+        "healthy": true,
+        "loss": 0.003981150221079588,
+        "mer": 0.0012,
+        "min_distance": 4.32367215405505,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.000625,
+        "elapsed_s": 871.324,
+        "epoch": 47,
+        "healthy": true,
+        "loss": 0.00416383845731616,
+        "mer": 0.00125,
+        "min_distance": 4.088250207431634,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00059625,
+        "elapsed_s": 883.126,
+        "epoch": 48,
+        "healthy": true,
+        "loss": 0.004042887594550848,
+        "mer": 0.00123,
+        "min_distance": 4.2522559110446165,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00049375,
+        "elapsed_s": 903.643,
+        "epoch": 49,
+        "healthy": true,
+        "loss": 0.003996124491095543,
+        "mer": 0.00098,
+        "min_distance": 4.35484336027407,
+        "noise_free_message_errors": 0
+      },
+      {
+        "ber": 0.00066875,
+        "elapsed_s": 924.166,
+        "epoch": 50,
+        "healthy": true,
+        "loss": 0.003671180922538042,
+        "mer": 0.00125,
+        "min_distance": 4.155913198544639,
+        "noise_free_message_errors": 0
+      }
+    ],
+    "selected_attempt": 0,
+    "total_steps": 25000
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "gates": [
+    {
+      "detail": "train.healthy = 1, required >= 1",
+      "name": "model_is_healthy",
+      "passed": true,
+      "type": "min"
+    },
+    {
+      "detail": "params.total = 776, required == 776",
+      "name": "parameter_count_matches_paper",
+      "passed": true,
+      "type": "equals"
+    },
+    {
+      "detail": "code.mean_energy = 4, required == 4 (tolerance 0.001)",
+      "name": "energy_constraint",
+      "passed": true,
+      "type": "equals"
+    },
+    {
+      "detail": "ae.ber_hi@5 = 0.006276, required <= 0.008",
+      "name": "ber_at_5db",
+      "passed": true,
+      "type": "max"
+    },
+    {
+      "detail": "ae.ber_hi@10 = 7.818e-06, required <= 2e-05",
+      "name": "ber_at_10db",
+      "passed": true,
+      "type": "max"
+    },
+    {
+      "detail": "ae.mer_hi@10 = 6.355e-05, required <= 0.0001",
+      "name": "mer_at_10db_below_1e-4",
+      "passed": true,
+      "type": "max"
+    },
+    {
+      "detail": "ae.ber@4 / uncoded.ber@4 = 0.2184, required <= 1",
+      "name": "better_than_uncoded_16qam_at_4db",
+      "passed": true,
+      "type": "max_ratio"
+    },
+    {
+      "detail": "ae.ber@8 = 0.0002213; no reference model to compare with",
+      "name": "no_regression_at_8db",
+      "passed": true,
+      "type": "no_regression"
+    }
+  ],
+  "passed": true
+}

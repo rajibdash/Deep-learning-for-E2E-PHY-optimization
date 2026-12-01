@@ -244,3 +244,68 @@ constellations of the AWGN and Rayleigh autoencoders on the first complex channe
 
 * Channel Equalization: For Rayleigh, 2x2 MIMO, and OFDM, the channel layer includes Zero-Forcing / single-tap frequency domain equalization
   assuming known Channel State Information (CSI). Without equalization, random phase rotations prevent the receiver from converging.
+
+# Implementation: `e2e_phy`
+
+The repository contains a tested implementation of the paper
+[*Low Complexity Autoencoder based End-to-End Learning of Coded Communications Systems*](docs/Low%20Complexity%20Autoencoder.pdf)
+(arXiv:1911.08009): the simulation, an MLOps layer and agents that run experiments.
+The design approach and all algorithms are described in **[docs/DESIGN.md](docs/DESIGN.md)**;
+recorded results are in [docs/results](docs/results/).
+
+| Part | Content |
+|---|---|
+| Simulation | Both autoencoder layouts (one-hot baseline, 267,528 parameters; low-complexity, 776 parameters), AWGN channel, Monte Carlo BER/MER/BLER with confidence intervals, conventional baseline (convolutional code, Viterbi hard/soft, BPSK/QAM), complexity tables II and IV, automatic checks of the paper's claims |
+| MLOps | Validated YAML configuration, run tracking, cached and resumable pipeline, quality gates, model registry with stages, model cards, HTTP serving, link monitoring, container |
+| Agents | Planner, trainer (successive halving under a training budget), evaluator, analyst and release agents with an auditable trace; rule-based policy, optional LLM policy restricted to legal actions |
+
+## Quick start
+
+```bash
+python -m pip install -e ".[train-cpu,dev]"   # Python >= 3.10; TensorFlow is needed for training only
+python -m pytest                              # about two minutes
+
+# The paper's main experiment (Figs. 5-7): train, evaluate, compare, gate, report, register
+e2e-phy run configs/experiments/lcae_k8_r12_qam16.yaml --gates configs/gates/lcae_k8_r12_qam16.yaml
+
+# The same pipeline in seconds on a small configuration
+e2e-phy run configs/experiments/lcae_k4_r12_qpsk.yaml --preset smoke
+
+# Agent campaign: search training Eb/N0, learning rate and seeds; release the winner if it passes the gates
+e2e-phy agent configs/agent/lcae_k8_campaign.yaml
+
+e2e-phy complexity configs/experiments/lcae_k8_r12_qam16.yaml   # Tables II and IV
+e2e-phy registry list                                            # registered models
+e2e-phy serve --name lcae_k8_r12_qam16 --stage staging           # HTTP inference on 127.0.0.1:8080
+```
+
+Outputs go to `runs/` (ignored by git). `make help` lists shortcuts; `e2e-phy --help` lists all commands.
+
+## Layout
+
+```
+src/e2e_phy/        package: config, channels, models, training, simulation, baselines,
+                    complexity, analysis, mlops, agents, cli
+configs/            experiments (every setup of the paper), quality gates, agent campaigns
+tests/              test-suite
+docs/DESIGN.md      design approach and algorithms
+docs/results/       recorded results of the runs described in DESIGN.md
+```
+
+## Result in brief
+
+For the paper's main configuration (M = 256, R = 1/2, 16-QAM equivalent) the 776-parameter model
+reproduces the autoencoder curve of Fig. 5. Measured BER: 6.2e-3 at 5 dB and 6.6e-6 at 10 dB; message
+error rate 5.3e-5 at 10 dB.
+
+![BER of the autoencoder and the conventional system](docs/results/lcae_k8_r12_qam16/ber.png)
+
+Three points to know, detailed in [docs/DESIGN.md](docs/DESIGN.md):
+
+* The curve coincides with uncoded antipodal signalling, `Q(sqrt(2 Eb/N0))`, to within 6 % up to 6 dB.
+  In this configuration the layout gives low complexity, not coding gain.
+* Against the conventional system the paper's claims hold except at the edges of the stated ranges:
+  the autoencoder beats hard-decision decoding from 0 to 9 dB and is tied with it at 10 dB; it beats
+  soft-decision decoding from 0 to 3 dB, not at 4 dB.
+* With the default Keras initialisation the model trained correctly for 1 of 10 seeds within 20
+  epochs. The data-dependent initialisation used here trained correctly for 10 of 10.

@@ -1,0 +1,124 @@
+[
+  {
+    "claim_id": "parameters_776_vs_267528",
+    "details": {},
+    "evidence": "stated for M=256, R=1/2, Mmod=16",
+    "source": "Sec. III-C",
+    "statement": "For M=256, R=1/2, Mmod=16 the original autoencoder has 267,528 learnable parameters and input dimension 256; the new autoencoder has 776 parameters and input dimension 8.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "ber_better_than_hard_cc_0_to_10db",
+    "details": {},
+    "evidence": "stated for a different configuration",
+    "source": "Abstract; Sec. III-B, Fig. 5",
+    "statement": "The autoencoder has a better BER than half-rate 16-QAM with hard-decision decoding over the full 0-10 dB range.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "ber_better_than_soft_cc_0_to_4db",
+    "details": {},
+    "evidence": "stated for a different configuration",
+    "source": "Abstract; Sec. III-B, Fig. 5",
+    "statement": "The autoencoder has a better BER than soft-decision decoding in the 0-4 dB range.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "ber_better_than_uncoded_16qam_0_to_4db",
+    "details": {},
+    "evidence": "stated for a different configuration",
+    "source": "Sec. III-B, Fig. 5",
+    "statement": "The autoencoder is better than uncoded 16-QAM in the 0-4 dB range.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "bler_inferior_to_baseline",
+    "details": {},
+    "evidence": "stated for a different configuration",
+    "source": "Sec. III-B, Fig. 6",
+    "statement": "The autoencoder has an inferior BLER than the (soft-decision) baseline.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "mer_below_1e-4_at_10db",
+    "details": {},
+    "evidence": "stated for M=256, R=1/2, Mmod=16",
+    "source": "Sec. III-B, Fig. 7",
+    "statement": "The autoencoder has a message error rate below 1e-4 at 10 dB.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "complexity_same_range_as_viterbi",
+    "details": {},
+    "evidence": "stated for M=256, R=1/2, Mmod=16",
+    "source": "Sec. III-C, Table IV",
+    "statement": "Without parallel processing, the autoencoder and the Viterbi decoder are in the same range of processing complexity.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "m2_overlaps_uncoded_bpsk",
+    "details": {},
+    "evidence": "stated for the M=2 baseline autoencoder",
+    "source": "Sec. III-A, Figs. 3-4",
+    "statement": "The BER curve of the M=2 autoencoder overlaps with that of uncoded BPSK.",
+    "verdict": "not_applicable"
+  },
+  {
+    "claim_id": "m256_bpsk_better_than_hard_cc_0_to_5db",
+    "details": {
+      "metric": "ber",
+      "points": [
+        {
+          "a": 0.120378375,
+          "b": 0.369415125,
+          "ebn0_db": 0.0,
+          "relation": "lower"
+        },
+        {
+          "a": 0.069049125,
+          "b": 0.2510855,
+          "ebn0_db": 1.0,
+          "relation": "lower"
+        },
+        {
+          "a": 0.032430125,
+          "b": 0.116077875,
+          "ebn0_db": 2.0,
+          "relation": "lower"
+        },
+        {
+          "a": 0.01192975,
+          "b": 0.0319985,
+          "ebn0_db": 3.0,
+          "relation": "lower"
+        },
+        {
+          "a": 0.00325275,
+          "b": 0.005413,
+          "ebn0_db": 4.0,
+          "relation": "lower"
+        },
+        {
+          "a": 0.000628625,
+          "b": 0.000572125,
+          "ebn0_db": 5.0,
+          "relation": "tie"
+        }
+      ]
+    },
+    "evidence": "holds at 0 dB (1.20e-01 vs 3.69e-01), 1 dB (6.90e-02 vs 2.51e-01), 2 dB (3.24e-02 vs 1.16e-01), 3 dB (1.19e-02 vs 3.20e-02), 4 dB (3.25e-03 vs 5.41e-03); statistically tied at 5 dB (6.29e-04 vs 5.72e-04)",
+    "source": "Sec. III-A, Fig. 3",
+    "statement": "For R=1/2 the M=256 autoencoder outperforms hard-decision CC in the 0-5 dB range.",
+    "verdict": "partially_supported"
+  },
+  {
+    "claim_id": "m256_bpsk_gap_about_1db_at_1e-5",
+    "details": {
+      "gap_db": 0.6683852854799408
+    },
+    "evidence": "BER 1e-5 at 7.02 dB (autoencoder) and 6.36 dB (hard-decision CC): gap +0.67 dB",
+    "source": "Sec. III-A, Fig. 3",
+    "statement": "For R=1/2 the M=256 autoencoder is only around 1 dB worse than hard-decision CC at a BER of 1e-5.",
+    "verdict": "supported"
+  }
+]

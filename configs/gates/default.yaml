@@ -1,0 +1,9 @@
+# The gates that apply when no gate file is given (they mirror DEFAULT_GATES in
+# src/e2e_phy/mlops/gates.py; a test keeps the two in step). Copy this file to add
+# thresholds for a specific configuration.
+#
+# model_is_healthy: the receiver must recover every message in the absence of noise.
+# no_regression:    a new model must not be clearly worse than the one in production.
+gates:
+  - {name: model_is_healthy, type: min, metric: train.healthy, threshold: 1}
+  - {name: no_regression_at_8db, type: no_regression, metric: "ae.ber@8", tolerance: 1.25, optional: true}

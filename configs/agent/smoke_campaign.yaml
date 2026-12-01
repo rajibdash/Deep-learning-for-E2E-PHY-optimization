@@ -1,0 +1,29 @@
+# Small campaign that exercises every agent in a few seconds (smoke test).
+#
+# It uses the QPSK-equivalent layout, which has spare width (2n = 2k) and becomes
+# decodable within a few hundred gradient steps, so the default health gate passes.
+name: smoke_campaign
+experiment: ../experiments/lcae_k4_r12_qpsk.yaml
+preset: smoke                    # 4 epochs of 200 steps per full-length trial
+
+search_space:
+  ebn0_db: [5.0, 7.0]
+seeds_per_point: 2
+
+objective:
+  ebn0_db: [4.0, 8.0]
+  messages: 5000
+
+budget:
+  training_steps: 2000           # 2.5 full-length trials for 4 candidates
+
+halving:
+  first_rung_epochs: 1
+  reduction: 2
+
+max_rounds: 1
+# no "gates" key: the default gates apply
+
+release:
+  model_name: smoke_model
+  stage: staging

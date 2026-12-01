@@ -1,0 +1,928 @@
+{
+  "messages": [
+    {
+      "content": {
+        "action": "plan",
+        "legal": [
+          "plan",
+          "stop"
+        ],
+        "reason": "next step of the campaign",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 0,
+      "time_utc": "2026-12-01T08:57:42Z"
+    },
+    {
+      "content": {
+        "round": 0,
+        "text": "round 0: 12 trials over 6 hyper-parameter points, covering the search grid",
+        "trials": [
+          {
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.001
+            },
+            "seed": 0,
+            "trial_id": "r0-p0-s0"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.001
+            },
+            "seed": 1,
+            "trial_id": "r0-p0-s1"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 2,
+            "trial_id": "r0-p1-s2"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 3,
+            "trial_id": "r0-p1-s3"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.001
+            },
+            "seed": 4,
+            "trial_id": "r0-p2-s4"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.001
+            },
+            "seed": 5,
+            "trial_id": "r0-p2-s5"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 6,
+            "trial_id": "r0-p3-s6"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 7,
+            "trial_id": "r0-p3-s7"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.001
+            },
+            "seed": 8,
+            "trial_id": "r0-p4-s8"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.001
+            },
+            "seed": 9,
+            "trial_id": "r0-p4-s9"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.003
+            },
+            "seed": 10,
+            "trial_id": "r0-p5-s10"
+          },
+          {
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.003
+            },
+            "seed": 11,
+            "trial_id": "r0-p5-s11"
+          }
+        ]
+      },
+      "kind": "plan",
+      "sender": "planner",
+      "seq": 1,
+      "time_utc": "2026-12-01T08:57:42Z"
+    },
+    {
+      "content": {
+        "action": "train",
+        "legal": [
+          "train",
+          "stop"
+        ],
+        "reason": "next step of the campaign",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 2,
+      "time_utc": "2026-12-01T08:57:42Z"
+    },
+    {
+      "content": {
+        "leaderboard": [
+          {
+            "ber": {
+              "4": 0.013655,
+              "8": 0.0002375
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.744522340781681,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 6,
+            "trial_id": "r0-p3-s6"
+          },
+          {
+            "ber": {
+              "4": 0.013355,
+              "8": 0.00027875
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.7145706157931953,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 7,
+            "trial_id": "r0-p3-s7"
+          },
+          {
+            "ber": {
+              "4": 0.01351625,
+              "8": 0.00028375
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.708103956900202,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 3,
+            "trial_id": "r0-p1-s3"
+          },
+          {
+            "ber": {
+              "4": 0.01391375,
+              "8": 0.000355
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.6531637255929397,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 2,
+            "trial_id": "r0-p1-s2"
+          },
+          {
+            "ber": {
+              "4": 0.01458875,
+              "8": 0.00036
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.6398397085825454,
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.003
+            },
+            "seed": 10,
+            "trial_id": "r0-p5-s10"
+          },
+          {
+            "ber": {
+              "4": 0.02464875,
+              "8": 0.00273
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -2.0860212264755784,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.001
+            },
+            "seed": 4,
+            "trial_id": "r0-p2-s4"
+          },
+          {
+            "ber": {
+              "4": 0.0358675,
+              "8": 0.00797875
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": true,
+            "objective": -1.771682017791738,
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.001
+            },
+            "seed": 8,
+            "trial_id": "r0-p4-s8"
+          },
+          {
+            "ber": {
+              "4": 0.037575,
+              "8": 0.01003875
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": false,
+            "objective": -1.7117106859132014,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.001
+            },
+            "seed": 1,
+            "trial_id": "r0-p0-s1"
+          },
+          {
+            "ber": {
+              "4": 0.03828,
+              "8": 0.00996125
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": false,
+            "objective": -1.7093571155309428,
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.001
+            },
+            "seed": 9,
+            "trial_id": "r0-p4-s9"
+          },
+          {
+            "ber": {
+              "4": 0.0392,
+              "8": 0.01102125
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": false,
+            "objective": -1.6822415395896058,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.001
+            },
+            "seed": 0,
+            "trial_id": "r0-p0-s0"
+          },
+          {
+            "ber": {
+              "4": 0.04127375,
+              "8": 0.0138725
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": false,
+            "objective": -1.6210856686228907,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.001
+            },
+            "seed": 5,
+            "trial_id": "r0-p2-s5"
+          },
+          {
+            "ber": {
+              "4": 0.04133875,
+              "8": 0.0139825
+            },
+            "eliminated_in_rung": null,
+            "epochs": 3,
+            "healthy": false,
+            "objective": -1.6190289158473272,
+            "overrides": {
+              "ebn0_db": 7.0,
+              "learning_rate": 0.003
+            },
+            "seed": 11,
+            "trial_id": "r0-p5-s11"
+          }
+        ],
+        "round": 0,
+        "rung": 0,
+        "text": "round 0 rung 0: 12 trials, leader r0-p3-s6 (healthy, objective -2.745), 114000 steps left"
+      },
+      "kind": "rung",
+      "sender": "trainer",
+      "seq": 3,
+      "time_utc": "2026-12-01T08:58:37Z"
+    },
+    {
+      "content": {
+        "leaderboard": [
+          {
+            "ber": {
+              "4": 0.01297,
+              "8": 0.00021375
+            },
+            "eliminated_in_rung": null,
+            "epochs": 12,
+            "healthy": true,
+            "objective": -2.778576950257855,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 3,
+            "trial_id": "r0-p1-s3"
+          },
+          {
+            "ber": {
+              "4": 0.01302625,
+              "8": 0.0002425
+            },
+            "eliminated_in_rung": null,
+            "epochs": 12,
+            "healthy": true,
+            "objective": -2.750234424078486,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 7,
+            "trial_id": "r0-p3-s7"
+          },
+          {
+            "ber": {
+              "4": 0.01339875,
+              "8": 0.0002425
+            },
+            "eliminated_in_rung": null,
+            "epochs": 12,
+            "healthy": true,
+            "objective": -2.7441119865657795,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 6,
+            "trial_id": "r0-p3-s6"
+          },
+          {
+            "ber": {
+              "4": 0.01333375,
+              "8": 0.00030625
+            },
+            "eliminated_in_rung": null,
+            "epochs": 12,
+            "healthy": true,
+            "objective": -2.694485797264303,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 2,
+            "trial_id": "r0-p1-s2"
+          }
+        ],
+        "round": 0,
+        "rung": 1,
+        "text": "round 0 rung 1: 4 trials, leader r0-p1-s3 (healthy, objective -2.779), 78000 steps left"
+      },
+      "kind": "rung",
+      "sender": "trainer",
+      "seq": 4,
+      "time_utc": "2026-12-01T08:59:20Z"
+    },
+    {
+      "content": {
+        "leaderboard": [
+          {
+            "ber": {
+              "4": 0.01289,
+              "8": 0.0002275
+            },
+            "eliminated_in_rung": null,
+            "epochs": 30,
+            "healthy": true,
+            "objective": -2.766382840826733,
+            "overrides": {
+              "ebn0_db": 3.0,
+              "learning_rate": 0.003
+            },
+            "seed": 3,
+            "trial_id": "r0-p1-s3"
+          },
+          {
+            "ber": {
+              "4": 0.01348375,
+              "8": 0.00027875
+            },
+            "eliminated_in_rung": null,
+            "epochs": 30,
+            "healthy": true,
+            "objective": -2.712487216101525,
+            "overrides": {
+              "ebn0_db": 5.0,
+              "learning_rate": 0.003
+            },
+            "seed": 7,
+            "trial_id": "r0-p3-s7"
+          }
+        ],
+        "round": 0,
+        "rung": 2,
+        "text": "round 0 rung 2: 2 trials, leader r0-p1-s3 (healthy, objective -2.766), 42000 steps left"
+      },
+      "kind": "rung",
+      "sender": "trainer",
+      "seq": 5,
+      "time_utc": "2026-12-01T09:00:02Z"
+    },
+    {
+      "content": {
+        "action": "evaluate",
+        "legal": [
+          "evaluate",
+          "stop"
+        ],
+        "reason": "next step of the campaign",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 6,
+      "time_utc": "2026-12-01T09:00:03Z"
+    },
+    {
+      "content": {
+        "text": "simulated 3 conventional reference curves"
+      },
+      "kind": "baseline",
+      "sender": "evaluator",
+      "seq": 7,
+      "time_utc": "2026-12-01T09:00:18Z"
+    },
+    {
+      "content": {
+        "ber": {
+          "0": 0.079256875,
+          "1": 0.057215,
+          "10": 6.375e-06,
+          "2": 0.038195,
+          "3": 0.023348125,
+          "4": 0.01306,
+          "5": 0.006441875,
+          "6": 0.002668125,
+          "7": 0.000864375,
+          "8": 0.000224375,
+          "9": 5.1666666666666664e-05
+        },
+        "text": "BER 7.93e-02 at 0 dB and 6.37e-06 at 10 dB (102 bit errors in 2000000 messages at the last point)"
+      },
+      "kind": "evaluation",
+      "sender": "evaluator",
+      "seq": 8,
+      "time_utc": "2026-12-01T09:00:18Z"
+    },
+    {
+      "content": {
+        "action": "analyze",
+        "legal": [
+          "analyze",
+          "stop"
+        ],
+        "reason": "next step of the campaign",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 9,
+      "time_utc": "2026-12-01T09:00:18Z"
+    },
+    {
+      "content": {
+        "claims": [
+          {
+            "claim_id": "parameters_776_vs_267528",
+            "details": {
+              "comparison": {
+                "baseline": {
+                  "input_dim": 256,
+                  "parameters": 267528
+                },
+                "low_complexity": {
+                  "input_dim": 8,
+                  "parameters": 776
+                },
+                "reduction_factor": 344.7525773195876
+              }
+            },
+            "evidence": "baseline layout: 267528 parameters, input dimension 256; low-complexity layout: 776 parameters, input dimension 8",
+            "source": "Sec. III-C",
+            "statement": "For M=256, R=1/2, Mmod=16 the original autoencoder has 267,528 learnable parameters and input dimension 256; the new autoencoder has 776 parameters and input dimension 8.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "ber_better_than_hard_cc_0_to_10db",
+            "details": {
+              "metric": "ber",
+              "points": [
+                {
+                  "a": 0.079256875,
+                  "b": 0.477425,
+                  "ebn0_db": 0.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.057215,
+                  "b": 0.4570125,
+                  "ebn0_db": 1.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.038195,
+                  "b": 0.408335,
+                  "ebn0_db": 2.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.023348125,
+                  "b": 0.3183175,
+                  "ebn0_db": 3.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.01306,
+                  "b": 0.200385,
+                  "ebn0_db": 4.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.006441875,
+                  "b": 0.08633,
+                  "ebn0_db": 5.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.002668125,
+                  "b": 0.0220225,
+                  "ebn0_db": 6.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.000864375,
+                  "b": 0.004055,
+                  "ebn0_db": 7.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.000224375,
+                  "b": 0.0006725,
+                  "ebn0_db": 8.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 5.1666666666666664e-05,
+                  "b": 4.958333333333333e-05,
+                  "ebn0_db": 9.0,
+                  "relation": "tie"
+                },
+                {
+                  "a": 6.375e-06,
+                  "b": 2.75e-06,
+                  "ebn0_db": 10.0,
+                  "relation": "tie"
+                }
+              ]
+            },
+            "evidence": "holds at 0 dB (7.93e-02 vs 4.77e-01), 1 dB (5.72e-02 vs 4.57e-01), 2 dB (3.82e-02 vs 4.08e-01), 3 dB (2.33e-02 vs 3.18e-01), 4 dB (1.31e-02 vs 2.00e-01), 5 dB (6.44e-03 vs 8.63e-02), 6 dB (2.67e-03 vs 2.20e-02), 7 dB (8.64e-04 vs 4.05e-03), 8 dB (2.24e-04 vs 6.73e-04); statistically tied at 9 dB (5.17e-05 vs 4.96e-05), 10 dB (6.37e-06 vs 2.75e-06)",
+            "source": "Abstract; Sec. III-B, Fig. 5",
+            "statement": "The autoencoder has a better BER than half-rate 16-QAM with hard-decision decoding over the full 0-10 dB range.",
+            "verdict": "partially_supported"
+          },
+          {
+            "claim_id": "ber_better_than_soft_cc_0_to_4db",
+            "details": {
+              "metric": "ber",
+              "points": [
+                {
+                  "a": 0.079256875,
+                  "b": 0.4077725,
+                  "ebn0_db": 0.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.057215,
+                  "b": 0.31514,
+                  "ebn0_db": 1.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.038195,
+                  "b": 0.1622675,
+                  "ebn0_db": 2.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.023348125,
+                  "b": 0.0470325,
+                  "ebn0_db": 3.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.01306,
+                  "b": 0.0060975,
+                  "ebn0_db": 4.0,
+                  "relation": "higher"
+                }
+              ]
+            },
+            "evidence": "holds at 0 dB (7.93e-02 vs 4.08e-01), 1 dB (5.72e-02 vs 3.15e-01), 2 dB (3.82e-02 vs 1.62e-01), 3 dB (2.33e-02 vs 4.70e-02); reversed at 4 dB (1.31e-02 vs 6.10e-03)",
+            "source": "Abstract; Sec. III-B, Fig. 5",
+            "statement": "The autoencoder has a better BER than soft-decision decoding in the 0-4 dB range.",
+            "verdict": "partially_supported"
+          },
+          {
+            "claim_id": "ber_better_than_uncoded_16qam_0_to_4db",
+            "details": {
+              "metric": "ber",
+              "points": [
+                {
+                  "a": 0.079256875,
+                  "b": 0.14098163506684167,
+                  "ebn0_db": 0.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.057215,
+                  "b": 0.11899740746592455,
+                  "ebn0_db": 1.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.038195,
+                  "b": 0.09774185373748699,
+                  "ebn0_db": 2.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.023348125,
+                  "b": 0.077453060292549,
+                  "ebn0_db": 3.0,
+                  "relation": "lower"
+                },
+                {
+                  "a": 0.01306,
+                  "b": 0.05862373728340438,
+                  "ebn0_db": 4.0,
+                  "relation": "lower"
+                }
+              ]
+            },
+            "evidence": "holds at 0 dB (7.93e-02 vs 1.41e-01), 1 dB (5.72e-02 vs 1.19e-01), 2 dB (3.82e-02 vs 9.77e-02), 3 dB (2.33e-02 vs 7.75e-02), 4 dB (1.31e-02 vs 5.86e-02)",
+            "source": "Sec. III-B, Fig. 5",
+            "statement": "The autoencoder is better than uncoded 16-QAM in the 0-4 dB range.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "bler_inferior_to_baseline",
+            "details": {
+              "metric": "bler",
+              "points": [
+                {
+                  "a": 1.0,
+                  "b": 1.0,
+                  "ebn0_db": 0.0,
+                  "relation": "tie"
+                },
+                {
+                  "a": 1.0,
+                  "b": 1.0,
+                  "ebn0_db": 1.0,
+                  "relation": "tie"
+                },
+                {
+                  "a": 1.0,
+                  "b": 1.0,
+                  "ebn0_db": 2.0,
+                  "relation": "tie"
+                },
+                {
+                  "a": 1.0,
+                  "b": 0.938,
+                  "ebn0_db": 3.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 1.0,
+                  "b": 0.36,
+                  "ebn0_db": 4.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.997,
+                  "b": 0.072,
+                  "ebn0_db": 5.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.8745,
+                  "b": 0.004222222222222222,
+                  "ebn0_db": 6.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.4915,
+                  "b": 0.0,
+                  "ebn0_db": 7.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.1655,
+                  "b": 0.0,
+                  "ebn0_db": 8.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.04066666666666666,
+                  "b": 0.0,
+                  "ebn0_db": 9.0,
+                  "relation": "higher"
+                },
+                {
+                  "a": 0.0051,
+                  "b": 0.0,
+                  "ebn0_db": 10.0,
+                  "relation": "higher"
+                }
+              ]
+            },
+            "evidence": "holds at 3 dB (1.00e+00 vs 9.38e-01), 4 dB (1.00e+00 vs 3.60e-01), 5 dB (9.97e-01 vs 7.20e-02), 6 dB (8.75e-01 vs 4.22e-03), 7 dB (4.91e-01 vs 0.00e+00), 8 dB (1.66e-01 vs 0.00e+00), 9 dB (4.07e-02 vs 0.00e+00), 10 dB (5.10e-03 vs 0.00e+00); statistically tied at 0 dB (1.00e+00 vs 1.00e+00), 1 dB (1.00e+00 vs 1.00e+00), 2 dB (1.00e+00 vs 1.00e+00)",
+            "source": "Sec. III-B, Fig. 6",
+            "statement": "The autoencoder has an inferior BLER than the (soft-decision) baseline.",
+            "verdict": "partially_supported"
+          },
+          {
+            "claim_id": "mer_below_1e-4_at_10db",
+            "details": {
+              "interval": [
+                4.201671801846345e-05,
+                6.190381178866566e-05
+              ],
+              "mer": 5.1e-05
+            },
+            "evidence": "MER = 5.10e-05 at 10 dB (95% interval 4.20e-05 to 6.19e-05, 2000000 messages)",
+            "source": "Sec. III-B, Fig. 7",
+            "statement": "The autoencoder has a message error rate below 1e-4 at 10 dB.",
+            "verdict": "supported"
+          },
+          {
+            "claim_id": "complexity_same_range_as_viterbi",
+            "details": {
+              "ratio": 0.7521712158808933
+            },
+            "evidence": "per 800-bit block: autoencoder (transmitter and receiver) 155200 operations, Viterbi decoder 206336 (4RN2^m), ratio 0.75",
+            "source": "Sec. III-C, Table IV",
+            "statement": "Without parallel processing, the autoencoder and the Viterbi decoder are in the same range of processing complexity.",
+            "verdict": "supported"
+          }
+        ],
+        "gates": {
+          "gates": [
+            {
+              "detail": "train.healthy = 1, required >= 1",
+              "name": "model_is_healthy",
+              "passed": true,
+              "type": "min"
+            },
+            {
+              "detail": "params.total = 776, required == 776",
+              "name": "parameter_count_matches_paper",
+              "passed": true,
+              "type": "equals"
+            },
+            {
+              "detail": "code.mean_energy = 4, required == 4 (tolerance 0.001)",
+              "name": "energy_constraint",
+              "passed": true,
+              "type": "equals"
+            },
+            {
+              "detail": "ae.ber_hi@5 = 0.006566, required <= 0.008",
+              "name": "ber_at_5db",
+              "passed": true,
+              "type": "max"
+            },
+            {
+              "detail": "ae.ber_hi@10 = 7.612e-06, required <= 2e-05",
+              "name": "ber_at_10db",
+              "passed": true,
+              "type": "max"
+            },
+            {
+              "detail": "ae.mer_hi@10 = 6.19e-05, required <= 0.0001",
+              "name": "mer_at_10db_below_1e-4",
+              "passed": true,
+              "type": "max"
+            },
+            {
+              "detail": "ae.ber@4 / uncoded.ber@4 = 0.2228, required <= 1",
+              "name": "better_than_uncoded_16qam_at_4db",
+              "passed": true,
+              "type": "max_ratio"
+            },
+            {
+              "detail": "ae.ber@8 = 0.0002244; no reference model to compare with",
+              "name": "no_regression_at_8db",
+              "passed": true,
+              "type": "no_regression"
+            }
+          ],
+          "passed": true
+        },
+        "healthy": true,
+        "reasons": [],
+        "recommendation": "release",
+        "text": "recommendation: release (all gates pass); paper claims: 4 supported, 3 partially_supported"
+      },
+      "kind": "assessment",
+      "sender": "analyst",
+      "seq": 10,
+      "time_utc": "2026-12-01T09:00:18Z"
+    },
+    {
+      "content": {
+        "action": "release",
+        "legal": [
+          "release",
+          "stop"
+        ],
+        "reason": "next step of the campaign",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 11,
+      "time_utc": "2026-12-01T09:00:19Z"
+    },
+    {
+      "content": {
+        "model": "lcae_k8_r12_qam16",
+        "stage": "staging",
+        "text": "lcae_k8_r12_qam16 v1 is in stage 'staging'",
+        "version": 1
+      },
+      "kind": "release",
+      "sender": "release",
+      "seq": 12,
+      "time_utc": "2026-12-01T09:00:19Z"
+    },
+    {
+      "content": {
+        "action": "stop",
+        "legal": [
+          "stop"
+        ],
+        "reason": "the model has been released",
+        "round": 0,
+        "source": "rule"
+      },
+      "kind": "decision",
+      "sender": "orchestrator",
+      "seq": 13,
+      "time_utc": "2026-12-01T09:00:19Z"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Quality gates for the paper's main configuration (M=256, R=1/2, 16-QAM equivalent).
+#
+# Error-rate gates use the upper limit of the 95 % interval (ae.*_hi@...), so a model
+# passes only when the Monte Carlo evidence is sufficient. The BER thresholds sit about
+# 0.4-0.6 dB above Q(sqrt(2 Eb/N0)), the error rate of signalling each of the k = 2n bits
+# antipodally, which is what a healthy model of this layout reaches (5.95e-3 at 5 dB,
+# 3.87e-6 at 10 dB).
+gates:
+  - {name: model_is_healthy, type: min, metric: train.healthy, threshold: 1}
+  - {name: parameter_count_matches_paper, type: equals, metric: params.total, value: 776}
+  - {name: energy_constraint, type: equals, metric: code.mean_energy, value: 4.0, tolerance: 0.001}
+  - {name: ber_at_5db, type: max, metric: "ae.ber_hi@5", threshold: 8.0e-3}
+  - {name: ber_at_10db, type: max, metric: "ae.ber_hi@10", threshold: 2.0e-5}
+  - {name: mer_at_10db_below_1e-4, type: max, metric: "ae.mer_hi@10", threshold: 1.0e-4}
+  - name: better_than_uncoded_16qam_at_4db
+    type: max_ratio
+    metric: "ae.ber@4"
+    reference_metric: "uncoded.ber@4"
+    threshold: 1.0
+  - {name: no_regression_at_8db, type: no_regression, metric: "ae.ber@8", tolerance: 1.25}

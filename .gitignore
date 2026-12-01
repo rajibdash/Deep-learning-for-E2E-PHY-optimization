@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# e2e-phy: experiment outputs (pipeline runs, tracking, registry, campaigns)
+runs/
