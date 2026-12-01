@@ -10,7 +10,7 @@ help:  ## list the targets
 install:  ## editable install with training and development dependencies
 	$(PYTHON) -m pip install -e ".[train-cpu,dev]"
 
-test:  ## full test suite (about one minute)
+test:  ## full test suite (about two minutes)
 	$(PYTHON) -m pytest
 
 test-fast:  ## skip the tests that train a model to convergence

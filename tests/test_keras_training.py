@@ -7,8 +7,9 @@ import pytest
 
 keras = pytest.importorskip("keras")
 
+from e2e_phy.baselines import build_conventional_system  # noqa: E402
 from e2e_phy.bits import all_messages, messages_to_bits  # noqa: E402
-from e2e_phy.config import SystemConfig, TrainingConfig  # noqa: E402
+from e2e_phy.config import SystemConfig, TrainingConfig, load_config  # noqa: E402
 from e2e_phy.models import build_architecture, codebook_diagnostics  # noqa: E402
 from e2e_phy.models.keras_model import (  # noqa: E402
     AWGNNoise,
@@ -16,8 +17,10 @@ from e2e_phy.models.keras_model import (  # noqa: E402
     build_keras_autoencoder,
     resolve_initialization,
 )
+from e2e_phy.simulation.monte_carlo import evaluate_autoencoder  # noqa: E402
 from e2e_phy.training import AutoencoderTrainer, train_autoencoder, training_data  # noqa: E402
 from e2e_phy.training.stability import initialization_study  # noqa: E402
+from helpers import CONFIGS  # noqa: E402
 
 LOW = SystemConfig(model_type="low_complexity", k=8, code_rate="1/2", modulation_order=16)
 EASY = SystemConfig(model_type="low_complexity", k=4, code_rate="1/2", modulation_order=4)
@@ -160,3 +163,20 @@ def test_initialization_study_runs_every_seed_with_both_schemes():
         row["runs"] == 2 and row["healthy"] == 0 and row["median_ber_healthy"] is None for row in study["summary"]
     )
     assert all(run["first_healthy_epoch"] is None for run in study["runs"])
+
+
+@pytest.mark.slow
+@pytest.mark.parametrize("path", sorted((CONFIGS / "experiments").glob("*.yaml")), ids=lambda p: p.stem)
+def test_every_shipped_experiment_trains_and_evaluates_at_toy_scale(path):
+    toy = {
+        "training": {"num_messages": 500, "epochs": 1, "diagnostics_messages": 500},
+        "evaluation": {"num_messages": 400, "ebn0_db": [3.0], "batch_size": 400},
+    }
+    config = load_config(path, preset="smoke", overrides=toy)
+    result = train_autoencoder(config.system, config.training)
+    assert result.runtime.parameter_count == build_architecture(config.system).parameters
+    assert result.runtime.codebook.shape == (config.system.M, config.system.real_dims)
+    point = evaluate_autoencoder(result.runtime, config.evaluation).points[0]
+    assert 0.0 <= point.ber <= 1.0 and point.messages >= 400 and point.blocks >= 1
+    chain = build_conventional_system(config.system, config.conventional)
+    assert chain.code.rate == config.system.code_rate and chain.modulation.order == config.system.modulation_order
