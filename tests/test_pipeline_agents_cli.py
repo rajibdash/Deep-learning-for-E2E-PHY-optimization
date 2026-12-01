@@ -348,3 +348,14 @@ def test_cli_run_registry_benchmark_and_monitor(capsys, tmp_path):
 def test_cli_agent_runs_a_campaign(capsys, tmp_path):
     assert main(["agent", str(CONFIGS / "agent" / "smoke_campaign.yaml"), "--output-dir", str(tmp_path)]) == 0
     assert "released: smoke_model v1 (staging)" in capsys.readouterr().out
+
+
+def test_cli_init_study_writes_the_comparison(capsys, tmp_path):
+    output = tmp_path / "study.json"
+    arguments = ["init-study", str(EASY), "--preset", "smoke", "--seeds", "1", "--epochs", "2", "--output", str(output)]
+    assert main(arguments) == 0
+    assert "data_dependent" in capsys.readouterr().out
+    summary = {row["initialization"]: row for row in json.loads(output.read_text())["summary"]}
+    assert set(summary) == {"keras_default", "data_dependent"} and summary["keras_default"]["runs"] == 1
+    # The data-dependent scheme makes the QPSK-equivalent layout decodable within 400 steps.
+    assert summary["data_dependent"]["healthy"] == 1

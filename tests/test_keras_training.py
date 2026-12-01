@@ -17,6 +17,7 @@ from e2e_phy.models.keras_model import (  # noqa: E402
     resolve_initialization,
 )
 from e2e_phy.training import AutoencoderTrainer, train_autoencoder, training_data  # noqa: E402
+from e2e_phy.training.stability import initialization_study  # noqa: E402
 
 LOW = SystemConfig(model_type="low_complexity", k=8, code_rate="1/2", modulation_order=16)
 EASY = SystemConfig(model_type="low_complexity", k=4, code_rate="1/2", modulation_order=4)
@@ -140,3 +141,22 @@ def test_no_restart_when_restarts_are_disabled():
     training = TrainingConfig(num_messages=1000, epochs=1, batch_size=500, max_restarts=0, diagnostics_messages=2000)
     assert len(train_autoencoder(LOW, training).attempts) == 1
     assert dataclasses.replace(training, epochs=3).steps == 6
+
+
+def test_initialization_study_runs_every_seed_with_both_schemes():
+    training = TrainingConfig(num_messages=1000, epochs=1, batch_size=500, diagnostics_messages=2000)
+    lines = []
+    study = initialization_study(LOW, training, seeds=[3, 4], log=lines.append)
+    assert [(run["initialization"], run["seed"]) for run in study["runs"]] == [
+        ("keras_default", 3),
+        ("keras_default", 4),
+        ("data_dependent", 3),
+        ("data_dependent", 4),
+    ]
+    assert [row["initialization"] for row in study["summary"]] == ["keras_default", "data_dependent"]
+    assert study["steps_per_run"] == 2 and study["seeds"] == [3, 4] and len(lines) == 4
+    # Two gradient steps leave the receiver untrained: the study reports that instead of failing.
+    assert all(
+        row["runs"] == 2 and row["healthy"] == 0 and row["median_ber_healthy"] is None for row in study["summary"]
+    )
+    assert all(run["first_healthy_epoch"] is None for run in study["runs"])

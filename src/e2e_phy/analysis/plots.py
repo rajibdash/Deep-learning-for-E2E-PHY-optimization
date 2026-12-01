@@ -75,7 +75,7 @@ def plot_constellation(runtime: AutoencoderRuntime, path: str | Path) -> Path:
     n = runtime.system.n
     columns = min(n, 4)
     rows = -(-n // columns)
-    figure = Figure(figsize=(3.0 * columns, 3.0 * rows))
+    figure = Figure(figsize=(3.2 * columns, 3.2 * rows), layout="constrained")
     grid = figure.subplots(rows, columns, squeeze=False)
     limit = 1.1 * float(np.abs(codebook).max())
     for use in range(rows * columns):
