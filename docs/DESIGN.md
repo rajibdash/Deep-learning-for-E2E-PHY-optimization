@@ -464,6 +464,7 @@ Decisions that shape the code:
 | Model card | `mlops/model_card.py` | Generated Markdown stored with each registered version |
 | Serving | `mlops/serving.py` | Standard-library HTTP service on the NumPy runtime |
 | Monitoring | `mlops/monitoring.py` | Pilot BER and Eb/N0 estimate over a sliding window, with alerts |
+| CI | `.github/workflows/ci.yml` | Lint, tests with coverage, then a smoke pipeline and a smoke agent campaign |
 | Container | `Dockerfile` | Runtime image without TensorFlow; training image with `--build-arg EXTRAS=train-cpu` |
 
 **Pipeline.** `e2e-phy run` executes
@@ -824,6 +825,7 @@ The integration tests train small models. They use the QPSK-equivalent layout, w
 
 `make lint`, `make test` and `make smoke` run the linter, the tests, and the smoke pipeline and smoke
 campaign through the command line.
+The CI workflow runs the same three steps on every pull request and on pushes to `main`.
 
 ---
 
